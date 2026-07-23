@@ -375,7 +375,3 @@ streamlit run tweet_app.py
 - Streamlit
 - SQL
 - Git & GitHub
-
----
-
-## ⭐ If you found this project helpful, please consider giving this repository a Star!
